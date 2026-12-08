@@ -64,7 +64,7 @@ function paeo_2026_assets() {
 	}
 
 	wp_enqueue_style('paeo-2026', get_template_directory_uri().'/assets/css/paeo-2026.css', array('style'), '2026.1');
-	wp_enqueue_script('paeo-2026', get_stylesheet_directory_uri().'/assets/js/paeo-2026.js', array(), '2026.1', true);
+	wp_enqueue_script('paeo-2026', get_stylesheet_directory_uri().'/assets/js/paeo-2026.js', array(), '2026.1', false);
 }
 add_action('wp_enqueue_scripts', 'paeo_2026_assets', 20);
 
