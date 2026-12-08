@@ -132,5 +132,7 @@
     </div>
 
 
-      
+
+<?php iagifted_partners_section(); ?>
+
 <?php get_footer(); ?>

@@ -223,6 +223,52 @@ add_action('init', 'iagifted_team_type');
 
 
 
+/**
+ * "Our Partners" logo grid, shared by the homepage and the PAEO page.
+ */
+function iagifted_partners_section() {
+	$partners = array(
+		array( 'file' => 'paeo.png',               'name' => 'Pan African Economics Olympiad' ),
+		array( 'file' => 'gsed.png',               'name' => 'GSED' ),
+		array( 'file' => 'iagifted.png',           'name' => 'iAGifted' ),
+		array( 'file' => 'eduhub-africa.png',      'name' => 'EDU HUB Africa' ),
+		array( 'file' => 'unesco.png',             'name' => 'UNESCO' ),
+		array( 'file' => 'unitwin.png',            'name' => 'UNESCO UniTwin' ),
+		array( 'file' => 'unesco-chair-lagos.png', 'name' => 'UNESCO Chair, Lagos' ),
+		array( 'file' => 'unilag.png',             'name' => 'University of Lagos' ),
+		array( 'file' => 'funaab.png',             'name' => 'FUNAAB' ),
+		array( 'file' => 'unn.png',                'name' => 'University of Nigeria, Nsukka' ),
+		array( 'file' => 'nmu.png',                'name' => 'Nigeria Maritime University' ),
+		array( 'file' => 'gateway-polytechnic.png', 'name' => 'Gateway Polytechnic' ),
+		array( 'file' => 'nspri.png',              'name' => 'NSPRI' ),
+		array( 'file' => 'indomie.png',            'name' => 'Indomie' ),
+		array( 'file' => 'rite-foods.png',         'name' => 'Rite Foods' ),
+		array( 'file' => 'geoplex.png',            'name' => 'Geoplex' ),
+	);
+
+	$dir = get_template_directory_uri() . '/assets/img/partners';
+	?>
+	<section class="partners" id="partners">
+		<div class="partners-wrap">
+			<span class="partners-pill">Our Partners</span>
+			<h2 class="partners-title">Trusted Institutions, Brands &amp; Partners</h2>
+
+			<div class="partners-grid">
+				<?php foreach ( $partners as $partner ) : ?>
+					<div class="partners-tile">
+						<img src="<?php echo esc_url( $dir . '/' . $partner['file'] ); ?>"
+							alt="<?php echo esc_attr( $partner['name'] ); ?>"
+							loading="lazy" decoding="async" />
+					</div>
+				<?php endforeach; ?>
+			</div>
+		</div>
+	</section>
+	<?php
+}
+
+
+
 
 
 

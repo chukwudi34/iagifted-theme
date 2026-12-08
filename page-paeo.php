@@ -199,6 +199,63 @@ $paeo_downloads = array(
 		'kind'  => 'PDF',
 	),
 );
+
+$paeo_papers = array(
+	array(
+		'title' => 'Business Case Competition',
+		'file'  => '2026_PAEO_BUSINESS_CASE_COMPETITION.pdf',
+		'desc'  => 'AfriPay: Building Africa&rsquo;s Next Cross-Border Payments Platform &mdash; the 2026 team case.',
+		'icon'  => 'fa-briefcase',
+		'kind'  => 'PDF',
+	),
+	array(
+		'title' => 'Economics &amp; Finance MCQ Paper',
+		'file'  => 'PAEO2026_Economics_Finance_MCQ.pdf',
+		'desc'  => 'Multiple-choice paper, 2 hours. Economics and finance questions as sat in Lagos.',
+		'icon'  => 'fa-list-ol',
+		'kind'  => 'PDF',
+	),
+	array(
+		'title' => 'Economics &amp; Finance Open Questions',
+		'file'  => 'PAEO2026_Economics_Finance_Open_Questions.pdf',
+		'desc'  => 'Open-response paper, 2 hours &mdash; the written section of the 2026 Olympiad.',
+		'icon'  => 'fa-file-alt',
+		'kind'  => 'PDF',
+	),
+	array(
+		'title' => 'MCQ Answer Key',
+		'file'  => 'PAEO2026_MCQ_Answer_Key.pdf',
+		'desc'  => 'Answer key and marking scheme for the multiple-choice paper.',
+		'icon'  => 'fa-check-circle',
+		'kind'  => 'PDF',
+	),
+	array(
+		'title' => 'Open Questions &mdash; Model Solutions',
+		'file'  => 'PAEO2026_Open_Questions_Solutions.pdf',
+		'desc'  => 'Model solutions and marking schemes for the open questions.',
+		'icon'  => 'fa-lightbulb',
+		'kind'  => 'PDF',
+	),
+);
+
+$paeo_card = function ( $download ) use ( $paeo_base, $paeo_size ) {
+	?>
+	<div class="paeo-card">
+		<div class="ico"><i class="fas <?php echo esc_attr( $download['icon'] ); ?>" aria-hidden="true"></i></div>
+		<div>
+			<h4><?php echo wp_kses_post( $download['title'] ); ?></h4>
+			<p><?php echo wp_kses_post( $download['desc'] ); ?></p>
+			<div class="meta">
+				<?php echo esc_html( $download['kind'] ); ?>
+				<?php echo $paeo_size( $download['file'] ) ? ' &middot; ' . esc_html( $paeo_size( $download['file'] ) ) : ''; ?>
+			</div>
+			<a class="paeo-btn" href="<?php echo esc_url( $paeo_base . '/' . $download['file'] ); ?>" target="_blank" rel="noopener">
+				<i class="fas fa-download" aria-hidden="true"></i>Download
+			</a>
+		</div>
+	</div>
+	<?php
+};
 ?>
 
 <div class="paeo-page">
@@ -350,22 +407,12 @@ $paeo_downloads = array(
 
 			<div class="paeo-pane" id="paeo-pane-downloads" role="tabpanel" aria-labelledby="paeo-tab-downloads" data-pane="downloads" tabindex="0" hidden>
 				<div class="paeo-downloads">
-					<?php foreach ( $paeo_downloads as $download ) : ?>
-						<div class="paeo-card">
-							<div class="ico"><i class="fas <?php echo esc_attr( $download['icon'] ); ?>" aria-hidden="true"></i></div>
-							<div>
-								<h4><?php echo esc_html( $download['title'] ); ?></h4>
-								<p><?php echo esc_html( $download['desc'] ); ?></p>
-								<div class="meta">
-									<?php echo esc_html( $download['kind'] ); ?>
-									<?php echo $paeo_size( $download['file'] ) ? ' &middot; ' . esc_html( $paeo_size( $download['file'] ) ) : ''; ?>
-								</div>
-								<a class="paeo-btn" href="<?php echo esc_url( $paeo_base . '/' . $download['file'] ); ?>" target="_blank" rel="noopener">
-									<i class="fas fa-download" aria-hidden="true"></i>Download
-								</a>
-							</div>
-						</div>
-					<?php endforeach; ?>
+					<?php foreach ( $paeo_downloads as $download ) { $paeo_card( $download ); } ?>
+				</div>
+
+				<h3 class="paeo-dl-group">2026 Exam Papers &amp; Solutions</h3>
+				<div class="paeo-downloads">
+					<?php foreach ( $paeo_papers as $download ) { $paeo_card( $download ); } ?>
 				</div>
 			</div>
 
@@ -373,5 +420,7 @@ $paeo_downloads = array(
 	</section>
 
 </div>
+
+<?php iagifted_partners_section(); ?>
 
 <?php get_footer(); ?>
