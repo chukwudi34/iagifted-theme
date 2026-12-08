@@ -44,6 +44,7 @@
                     <li <?php if(is_front_page()){ echo 'class="active"';} ?>><a href="<?php echo site_url('/'); ?>">Home</a></li>
                     <li <?php if(is_page('About')){ echo 'class="active"';} ?>><a href="<?php echo site_url('/about'); ?>">About Us</a></li>
                     <li <?php if(is_page('Services')){ echo 'class="active"';} ?>><a href="<?php echo site_url('/services'); ?>">What We Do</a></li>
+                    <li <?php if(is_page('paeo')){ echo 'class="active"';} ?>><a href="<?php echo site_url('/paeo'); ?>">PAEO</a></li>
                     <li <?php if(is_page('News')){ echo 'class="active"';} ?>><a href="<?php echo site_url('/news'); ?>">News & Events</a></li>
                     <li <?php if(is_page('Gallery')){ echo 'class="active"';} ?>><a href="<?php echo site_url('/gallery'); ?>">Gallery</a></li>
                     <li <?php if(is_page('Contact')){ echo 'class="active"';} ?>><a href="<?php echo site_url('/contact'); ?>">Contact</a></li>

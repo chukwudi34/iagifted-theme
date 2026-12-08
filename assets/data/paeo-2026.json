@@ -1,0 +1,1717 @@
+{
+ "rows": [
+  {
+   "id": 10601,
+   "name": "Oluwamurewa Ogunleye",
+   "school": "The Ambassadors College, Ota",
+   "category": "Junior",
+   "mcq": 25,
+   "open": 19,
+   "bc": 78,
+   "bch": 39,
+   "total": 83,
+   "medal": "GOLD",
+   "cert": {
+    "file": "certificates/medals/OLUWAMUREWA-OGUNLEYE.pdf",
+    "name": "Oluwamurewa Ogunleye",
+    "school": "The Ambassadors College, Ota",
+    "medal": "GOLD",
+    "role": null,
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10615,
+   "name": "Beatrice Konwea",
+   "school": "The Ambassadors College, Ota",
+   "category": "Junior",
+   "mcq": 33.75,
+   "open": 5,
+   "bc": 85.6,
+   "bch": 42.8,
+   "total": 81.55,
+   "medal": "SILVER",
+   "cert": {
+    "file": "certificates/medals/BEATRICE-KONWEA.pdf",
+    "name": "Beatrice Konwea",
+    "school": "The Ambassadors College, Ota",
+    "medal": "SILVER",
+    "role": null,
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10637,
+   "name": "Ugochukwu Obi-Okafor",
+   "school": "The Ambassadors College, Ota",
+   "category": "Junior",
+   "mcq": 36.25,
+   "open": 5,
+   "bc": 79.1,
+   "bch": 39.55,
+   "total": 80.8,
+   "medal": "SILVER",
+   "cert": {
+    "file": "certificates/medals/UGOCHUKWU-OBI-OKAFOR.pdf",
+    "name": "Ugochukwu Obi-Okafor",
+    "school": "The Ambassadors College, Ota",
+    "medal": "SILVER",
+    "role": null,
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10550,
+   "name": "Abdulrahman Sanusi",
+   "school": "The Ambassadors College, Ota",
+   "category": "Junior",
+   "mcq": 31.25,
+   "open": 5,
+   "bc": 76.1,
+   "bch": 38.05,
+   "total": 74.3,
+   "medal": "SILVER",
+   "cert": {
+    "file": "certificates/medals/ABDULRAHMAN-SANUSI.pdf",
+    "name": "Abdulrahman Sanusi",
+    "school": "The Ambassadors College, Ota",
+    "medal": "SILVER",
+    "role": null,
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10638,
+   "name": "Ogechi Avajah",
+   "school": "The Ambassadors College, Ota",
+   "category": "Junior",
+   "mcq": 25,
+   "open": 11,
+   "bc": 73.6,
+   "bch": 36.8,
+   "total": 72.8,
+   "medal": "BRONZE",
+   "cert": {
+    "file": "certificates/medals/OGECHI-AVAJAH.pdf",
+    "name": "Ogechi Avajah",
+    "school": "The Ambassadors College, Ota",
+    "medal": "BRONZE",
+    "role": null,
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10236,
+   "name": "David Dooyum Utsaha",
+   "school": "Loyola Jesuit College, Abuja",
+   "category": "Junior",
+   "mcq": 30,
+   "open": 3,
+   "bc": 78,
+   "bch": 39,
+   "total": 72,
+   "medal": "BRONZE",
+   "cert": {
+    "file": "certificates/medals/DAVID-DOOYUM-UTSAHA.pdf",
+    "name": "David Dooyum Utsaha",
+    "school": "Loyola Jesuit College, Abuja",
+    "medal": "BRONZE",
+    "role": null,
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10072,
+   "name": "Cynthia MHSK Kimani",
+   "school": "Moi High School Kabarak",
+   "category": "Junior",
+   "mcq": 31.25,
+   "open": 1,
+   "bc": 78.8,
+   "bch": 39.4,
+   "total": 71.65,
+   "medal": "BRONZE",
+   "cert": {
+    "file": "certificates/medals/CYNTHIA-MHSK-KIMANI.pdf",
+    "name": "Cynthia MHSK Kimani",
+    "school": "Moi High School Kabarak",
+    "medal": "BRONZE",
+    "role": null,
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10614,
+   "name": "Ibukunoluwa Sanyaolu",
+   "school": "The Ambassadors College, Ota",
+   "category": "Junior",
+   "mcq": 17.5,
+   "open": 9,
+   "bc": 81.7,
+   "bch": 40.85,
+   "total": 67.35,
+   "medal": "BRONZE",
+   "cert": {
+    "file": "certificates/medals/IBUKUNOLUWA-SANYAOLU.pdf",
+    "name": "Ibukunoluwa Sanyaolu",
+    "school": "The Ambassadors College, Ota",
+    "medal": "BRONZE",
+    "role": null,
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10238,
+   "name": "Kosisochukwu Obi",
+   "school": "Loyola Jesuit College, Abuja",
+   "category": "Junior",
+   "mcq": 23.75,
+   "open": 1,
+   "bc": 81.7,
+   "bch": 40.85,
+   "total": 65.6,
+   "medal": "BRONZE",
+   "cert": {
+    "file": "certificates/medals/KOSISOCHUKWU-OBI.pdf",
+    "name": "Kosisochukwu Obi",
+    "school": "Loyola Jesuit College, Abuja",
+    "medal": "BRONZE",
+    "role": null,
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10583,
+   "name": "Tanitoluwa Ajibola",
+   "school": "The Ambassadors College, Ota",
+   "category": "Junior",
+   "mcq": 30,
+   "open": 1,
+   "bc": 68.5,
+   "bch": 34.25,
+   "total": 65.25,
+   "medal": "BRONZE",
+   "cert": {
+    "file": "certificates/medals/TANITOLUWA-AJIBOLA.pdf",
+    "name": "Tanitoluwa Ajibola",
+    "school": "The Ambassadors College, Ota",
+    "medal": "BRONZE",
+    "role": null,
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10553,
+   "name": "Chimaobi Iwegbulam",
+   "school": "The Ambassadors College, Ota",
+   "category": "Junior",
+   "mcq": 23.75,
+   "open": 2,
+   "bc": 78.8,
+   "bch": 39.4,
+   "total": 65.15,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/CHIMAOBI-IWEGBULAM.pdf",
+    "name": "Chimaobi Iwegbulam",
+    "school": "The Ambassadors College, Ota",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10360,
+   "name": "Temidire Demilade Jinadu",
+   "school": "Graceland International School, Port Harcourt",
+   "category": "Junior",
+   "mcq": 16.25,
+   "open": 3,
+   "bc": 85.6,
+   "bch": 42.8,
+   "total": 62.05,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/TEMIDIRE-JINADU.pdf",
+    "name": "Temidire Jinadu",
+    "school": "Graceland International School, Port Harcourt",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10627,
+   "name": "Tenioluwa Filani",
+   "school": "The Ambassadors College, Ota",
+   "category": "Junior",
+   "mcq": 17.5,
+   "open": 3,
+   "bc": 79.9,
+   "bch": 39.95,
+   "total": 60.45,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/TENIOLUWA-FILANI.pdf",
+    "name": "Tenioluwa Filani",
+    "school": "The Ambassadors College, Ota",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10684,
+   "name": "Testimony Olulade",
+   "school": "The Ambassadors College, Ota",
+   "category": "Junior",
+   "mcq": 12.5,
+   "open": 5,
+   "bc": 85.6,
+   "bch": 42.8,
+   "total": 60.3,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/TESTIMONY-OLULADE.pdf",
+    "name": "Testimony Olulade",
+    "school": "The Ambassadors College, Ota",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10674,
+   "name": "Richard Adegboye",
+   "school": "The Ambassadors College, Ota",
+   "category": "Junior",
+   "mcq": 18.75,
+   "open": 0,
+   "bc": 79.6,
+   "bch": 39.8,
+   "total": 58.55,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/RICHARD-ADEGBOYE.pdf",
+    "name": "Richard Adegboye",
+    "school": "The Ambassadors College, Ota",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10557,
+   "name": "Mojetoluwa Majekodunmi",
+   "school": "The Ambassadors College, Ota",
+   "category": "Junior",
+   "mcq": 22.5,
+   "open": 0,
+   "bc": 64.8,
+   "bch": 32.4,
+   "total": 54.9,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/MOJETOLUWA-MAJEKODUNMI.pdf",
+    "name": "Mojetoluwa Majekodunmi",
+    "school": "The Ambassadors College, Ota",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10233,
+   "name": "Akaolisa Uchemefuna",
+   "school": "Loyola Jesuit College, Abuja",
+   "category": "Junior",
+   "mcq": 18.75,
+   "open": 0,
+   "bc": 68.5,
+   "bch": 34.25,
+   "total": 53,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/AKAOLISA-UCHEMEFUNA.pdf",
+    "name": "Akaolisa Uchemefuna",
+    "school": "Loyola Jesuit College, Abuja",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10405,
+   "name": "Worthy Agha-David",
+   "school": "Graceland International School, Port Harcourt",
+   "category": "Junior",
+   "mcq": 12.5,
+   "open": 0,
+   "bc": 79.1,
+   "bch": 39.55,
+   "total": 52.05,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/WORTHY-AGHA-DAVID.pdf",
+    "name": "Worthy Agha-David",
+    "school": "Graceland International School, Port Harcourt",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10383,
+   "name": "Dominion Okon",
+   "school": "Graceland International School, Port Harcourt",
+   "category": "Junior",
+   "mcq": 0,
+   "open": 1,
+   "bc": 79.9,
+   "bch": 39.95,
+   "total": 40.95,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/DOMINION-OKON.pdf",
+    "name": "Dominion Okon",
+    "school": "Graceland International School, Port Harcourt",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10541,
+   "name": "Daniel Chidi Abara",
+   "school": "The Ambassadors College, Ota",
+   "category": "Senior",
+   "mcq": 75,
+   "open": 11,
+   "bc": 84.7,
+   "bch": 42.35,
+   "total": 128.35,
+   "medal": "GOLD",
+   "cert": {
+    "file": "certificates/medals/DANIEL-CHIDI-ABARA.pdf",
+    "name": "Daniel Chidi Abara",
+    "school": "The Ambassadors College, Ota",
+    "medal": "GOLD",
+    "role": null,
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10507,
+   "name": "Olotitololuwa Ogunleye",
+   "school": "The Ambassadors College, Ota",
+   "category": "Senior",
+   "mcq": 68.75,
+   "open": 10,
+   "bc": 79.6,
+   "bch": 39.8,
+   "total": 118.55,
+   "medal": "GOLD",
+   "cert": {
+    "file": "certificates/medals/OLOTITOLOLUWA-OGUNLEYE.pdf",
+    "name": "Olotitololuwa Ogunleye",
+    "school": "The Ambassadors College, Ota",
+    "medal": "GOLD",
+    "role": null,
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10424,
+   "name": "Jamal Okunubi",
+   "school": "The Ambassadors College, Ota",
+   "category": "Senior",
+   "mcq": 66.25,
+   "open": 8,
+   "bc": 81.7,
+   "bch": 40.85,
+   "total": 115.1,
+   "medal": "GOLD",
+   "cert": {
+    "file": "certificates/medals/JAMAL-OKUNUBI.pdf",
+    "name": "Jamal Okunubi",
+    "school": "The Ambassadors College, Ota",
+    "medal": "GOLD",
+    "role": null,
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10465,
+   "name": "Jerioluwa Ireyomi",
+   "school": "The Ambassadors College, Ota",
+   "category": "Senior",
+   "mcq": 60,
+   "open": 8,
+   "bc": 79.9,
+   "bch": 39.95,
+   "total": 107.95,
+   "medal": "SILVER",
+   "cert": {
+    "file": "certificates/participation/JERIOLA-IREYOMI.pdf",
+    "name": "Jeriola Ireyomi",
+    "school": "The Ambassadors College, Ota",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": null
+   }
+  },
+  {
+   "id": 10268,
+   "name": "Hallel Okpere-Udo",
+   "school": "Graceland International School, Port Harcourt",
+   "category": "Senior",
+   "mcq": 48.75,
+   "open": 10,
+   "bc": 86.6,
+   "bch": 43.3,
+   "total": 102.05,
+   "medal": "SILVER",
+   "cert": {
+    "file": "certificates/medals/HALLEL-OKPERE-UDO.pdf",
+    "name": "Hallel Okpere-Udo",
+    "school": "Graceland International School, Port Harcourt",
+    "medal": "SILVER",
+    "role": null,
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10258,
+   "name": "Victor Osunwa",
+   "school": "Graceland International School, Port Harcourt",
+   "category": "Senior",
+   "mcq": 65,
+   "open": 0,
+   "bc": 73.6,
+   "bch": 36.8,
+   "total": 101.8,
+   "medal": "SILVER",
+   "cert": {
+    "file": "certificates/medals/VICTOR-OSUNWA.pdf",
+    "name": "Victor Osunwa",
+    "school": "Graceland International School, Port Harcourt",
+    "medal": "SILVER",
+    "role": null,
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10687,
+   "name": "Demilade Taiwo",
+   "school": "The Ambassadors College, Ota",
+   "category": "Senior",
+   "mcq": 50,
+   "open": 5,
+   "bc": 84.7,
+   "bch": 42.35,
+   "total": 97.35,
+   "medal": "SILVER",
+   "cert": {
+    "file": "certificates/medals/DEMILADE-TAIWO.pdf",
+    "name": "Demilade Taiwo",
+    "school": "The Ambassadors College, Ota",
+    "medal": "SILVER",
+    "role": null,
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10207,
+   "name": "Moses Maina",
+   "school": "Alliance High School",
+   "category": "Senior",
+   "mcq": 35,
+   "open": 4,
+   "bc": 78.8,
+   "bch": 39.4,
+   "total": 78.4,
+   "medal": "SILVER",
+   "cert": null
+  },
+  {
+   "id": 10172,
+   "name": "Hadriel Muna",
+   "school": "Alliance High School",
+   "category": "Senior",
+   "mcq": 31.25,
+   "open": 3,
+   "bc": 85.6,
+   "bch": 42.8,
+   "total": 77.05,
+   "medal": "SILVER",
+   "cert": {
+    "file": "certificates/medals/HADRIEL-MUNA.pdf",
+    "name": "Hadriel Muna",
+    "school": "Alliance High School",
+    "medal": "SILVER",
+    "role": null,
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10267,
+   "name": "Goodluck Gwoje Jobson-Gwatana",
+   "school": "Graceland International School, Port Harcourt",
+   "category": "Senior",
+   "mcq": 31.25,
+   "open": 4,
+   "bc": 79.6,
+   "bch": 39.8,
+   "total": 75.05,
+   "medal": "BRONZE",
+   "cert": {
+    "file": "certificates/medals/GOODLUCK-GWOJE-JOBSON-GWATANA.pdf",
+    "name": "Goodluck Gwoje Jobson-Gwatana",
+    "school": "Graceland International School, Port Harcourt",
+    "medal": "BRONZE",
+    "role": null,
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10467,
+   "name": "David Abara",
+   "school": "The Ambassadors College, Ota",
+   "category": "Senior",
+   "mcq": 31.25,
+   "open": 1,
+   "bc": 79.1,
+   "bch": 39.55,
+   "total": 71.8,
+   "medal": "BRONZE",
+   "cert": {
+    "file": "certificates/medals/DAVID-ABARA.pdf",
+    "name": "David Abara",
+    "school": "The Ambassadors College, Ota",
+    "medal": "BRONZE",
+    "role": null,
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10328,
+   "name": "Daisy Mukoro Efetobore",
+   "school": "Graceland International School, Port Harcourt",
+   "category": "Senior",
+   "mcq": 37.5,
+   "open": 1,
+   "bc": 64.8,
+   "bch": 32.4,
+   "total": 70.9,
+   "medal": "BRONZE",
+   "cert": {
+    "file": "certificates/medals/DAISY-MUKORO-EFETOBORE.pdf",
+    "name": "Daisy Mukoro Efetobore",
+    "school": "Graceland International School, Port Harcourt",
+    "medal": "BRONZE",
+    "role": null,
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10341,
+   "name": "Oghogho Miriam Ogbalor",
+   "school": "Graceland International School, Port Harcourt",
+   "category": "Senior",
+   "mcq": 25,
+   "open": 6,
+   "bc": 78,
+   "bch": 39,
+   "total": 70,
+   "medal": "BRONZE",
+   "cert": {
+    "file": "certificates/medals/OGHOGHO-MIRIAM-OGBALOR.pdf",
+    "name": "Oghogho Miriam Ogbalor",
+    "school": "Graceland International School, Port Harcourt",
+    "medal": "BRONZE",
+    "role": null,
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10116,
+   "name": "Alyssa Wairimu",
+   "school": "Moi High School Kabarak",
+   "category": "Senior",
+   "mcq": 31.25,
+   "open": 2,
+   "bc": 68.5,
+   "bch": 34.25,
+   "total": 67.5,
+   "medal": "BRONZE",
+   "cert": null
+  },
+  {
+   "id": 10454,
+   "name": "Eniike Odebunmi",
+   "school": "The Ambassadors College, Ota",
+   "category": "Senior",
+   "mcq": 17.5,
+   "open": 5,
+   "bc": 85.6,
+   "bch": 42.8,
+   "total": 65.3,
+   "medal": "BRONZE",
+   "cert": {
+    "file": "certificates/medals/ENIIKE-ODEBUNMI.pdf",
+    "name": "Eniike Odebunmi",
+    "school": "The Ambassadors College, Ota",
+    "medal": "BRONZE",
+    "role": null,
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10194,
+   "name": "Aurelius Ngare Mureithi",
+   "school": "Alliance High School",
+   "category": "Senior",
+   "mcq": 18.75,
+   "open": 4,
+   "bc": 84.7,
+   "bch": 42.35,
+   "total": 65.1,
+   "medal": "BRONZE",
+   "cert": {
+    "file": "certificates/medals/AURELIUS-NGARE-MUREITHI.pdf",
+    "name": "Aurelius Ngare Mureithi",
+    "school": "Alliance High School",
+    "medal": "BRONZE",
+    "role": null,
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10158,
+   "name": "Griffin Fadhili Mulanda",
+   "school": "Moi High School Kabarak",
+   "category": "Senior",
+   "mcq": 17.5,
+   "open": 4,
+   "bc": 79.9,
+   "bch": 39.95,
+   "total": 61.45,
+   "medal": "BRONZE",
+   "cert": {
+    "file": "certificates/medals/GRIFFIN-FADHILI-MULANDA.pdf",
+    "name": "Griffin Fadhili Mulanda",
+    "school": "Moi High School Kabarak",
+    "medal": "BRONZE",
+    "role": null,
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10200,
+   "name": "Allan Mutwiri",
+   "school": "Alliance High School",
+   "category": "Senior",
+   "mcq": 18.75,
+   "open": 2,
+   "bc": 76.1,
+   "bch": 38.05,
+   "total": 58.8,
+   "medal": "BRONZE",
+   "cert": null
+  },
+  {
+   "id": 10214,
+   "name": "Gloria Bii",
+   "school": "Moi High School Kabarak",
+   "category": "Senior",
+   "mcq": null,
+   "open": 10214,
+   "bc": 0,
+   "bch": 73.6,
+   "total": null,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/GLORIA-BII.pdf",
+    "name": "Gloria Bii",
+    "school": "Moi High School Kabarak",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10054,
+   "name": "Tim Howard",
+   "school": "Alliance High School",
+   "category": "Senior",
+   "mcq": null,
+   "open": 10054,
+   "bc": 2,
+   "bch": 79.6,
+   "total": null,
+   "medal": null,
+   "cert": null
+  },
+  {
+   "id": 10213,
+   "name": "Emmanuel Karanja",
+   "school": "Alliance High School",
+   "category": "Senior",
+   "mcq": null,
+   "open": 10213,
+   "bc": 2,
+   "bch": 64.8,
+   "total": null,
+   "medal": null,
+   "cert": null
+  },
+  {
+   "id": 10334,
+   "name": "Maya Okwu",
+   "school": "Graceland International School, Port Harcourt",
+   "category": "Senior",
+   "mcq": null,
+   "open": 10334,
+   "bc": 2,
+   "bch": 68.5,
+   "total": null,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/MAYA-OKWU.pdf",
+    "name": "Maya Okwu",
+    "school": "Graceland International School, Port Harcourt",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10299,
+   "name": "Kayla Amarachi Okoye",
+   "school": "Graceland International School, Port Harcourt",
+   "category": "Senior",
+   "mcq": null,
+   "open": 10299,
+   "bc": 2,
+   "bch": 76.1,
+   "total": null,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/KAYLA-OKOYE.pdf",
+    "name": "Kayla Okoye",
+    "school": "Graceland International School, Port Harcourt",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10159,
+   "name": "Eileen Mirell Juma",
+   "school": "Moi High School Kabarak",
+   "category": "Senior",
+   "mcq": null,
+   "open": 10159,
+   "bc": 2,
+   "bch": 79.1,
+   "total": null,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/EILEEN-JUMA.pdf",
+    "name": "Eileen Juma",
+    "school": "Moi High School Kabarak",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10085,
+   "name": "Shawn Munene Kithinji",
+   "school": "Moi High School Kabarak",
+   "category": "Senior",
+   "mcq": null,
+   "open": 10085,
+   "bc": 2,
+   "bch": 64.8,
+   "total": null,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/SHAWN-KITHINJI.pdf",
+    "name": "Shawn Kithinji",
+    "school": "Moi High School Kabarak",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10482,
+   "name": "Inino Obosi-iyor",
+   "school": "The Ambassadors College, Ota",
+   "category": "Senior",
+   "mcq": null,
+   "open": 10482,
+   "bc": 0,
+   "bch": 73.6,
+   "total": null,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/OBOSI-IYOR-ININO.pdf",
+    "name": "Obosi-Iyor Inino",
+    "school": "The Ambassadors College, Ota",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10305,
+   "name": "Daniel Johanna Jodie",
+   "school": "Graceland International School, Port Harcourt",
+   "category": "Senior",
+   "mcq": null,
+   "open": 10305,
+   "bc": 1,
+   "bch": 78.8,
+   "total": null,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/JOHANNA-DANIEL.pdf",
+    "name": "Johanna Daniel",
+    "school": "Graceland International School, Port Harcourt",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10516,
+   "name": "Omesham Opute",
+   "school": "The Ambassadors College, Ota",
+   "category": "Senior",
+   "mcq": null,
+   "open": 10516,
+   "bc": 2,
+   "bch": 85.6,
+   "total": null,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/OMESHAM-OPUTE.pdf",
+    "name": "Omesham Opute",
+    "school": "The Ambassadors College, Ota",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10131,
+   "name": "Abigael Nzioki",
+   "school": "Moi High School Kabarak",
+   "category": "Senior",
+   "mcq": null,
+   "open": 10131,
+   "bc": 2,
+   "bch": 78,
+   "total": null,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/ABIGAEL-NZIOKI.pdf",
+    "name": "Abigael Nzioki",
+    "school": "Moi High School Kabarak",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10674,
+   "name": "Richard Adegboye",
+   "school": "The Ambassadors College, Ota",
+   "category": "Senior",
+   "mcq": null,
+   "open": 10674,
+   "bc": 4,
+   "bch": 79.6,
+   "total": null,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/RICHARD-ADEGBOYE.pdf",
+    "name": "Richard Adegboye",
+    "school": "The Ambassadors College, Ota",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Junior"
+   }
+  },
+  {
+   "id": 10133,
+   "name": "Xavier Mudemba Anekeya",
+   "school": "Moi High School Kabarak",
+   "category": "Senior",
+   "mcq": null,
+   "open": 10133,
+   "bc": 0,
+   "bch": 81.7,
+   "total": null,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/XAVIER-ANEKEYA.pdf",
+    "name": "Xavier Anekeya",
+    "school": "Moi High School Kabarak",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10139,
+   "name": "Rabyjos Kerubo Obwangi",
+   "school": "Moi High School Kabarak",
+   "category": "Senior",
+   "mcq": null,
+   "open": 10139,
+   "bc": 0,
+   "bch": 85.6,
+   "total": null,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/RABYJOS-OBWANGI.pdf",
+    "name": "Rabyjos Obwangi",
+    "school": "Moi High School Kabarak",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Senior"
+   }
+  },
+  {
+   "id": 10293,
+   "name": "Damiete Frank-Briggs",
+   "school": "Graceland International School, Port Harcourt",
+   "category": "Senior",
+   "mcq": null,
+   "open": 10293,
+   "bc": 0,
+   "bch": 84.7,
+   "total": null,
+   "medal": null,
+   "cert": {
+    "file": "certificates/participation/DAMIETE-FRANK-BRIGGS.pdf",
+    "name": "Damiete Frank-Briggs",
+    "school": "Graceland International School, Port Harcourt",
+    "medal": null,
+    "role": "CONTESTANT",
+    "category": "Senior"
+   }
+  }
+ ],
+ "medals": [
+  {
+   "file": "certificates/medals/ABDULRAHMAN-SANUSI.pdf",
+   "name": "Abdulrahman Sanusi",
+   "school": "The Ambassadors College, Ota",
+   "medal": "SILVER",
+   "role": null,
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/medals/ALLAN-MUTWIRI.pdf",
+   "name": "Allan Mutwiri",
+   "school": "Alliance High School",
+   "medal": "BRONZE",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/ALYSSA-WAIRIMU.pdf",
+   "name": "Alyssa Wairimu",
+   "school": "Moi High School Kabarak",
+   "medal": "BRONZE",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/AURELIUS-NGARE-MUREITHI.pdf",
+   "name": "Aurelius Ngare Mureithi",
+   "school": "Alliance High School",
+   "medal": "BRONZE",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/BEATRICE-KONWEA.pdf",
+   "name": "Beatrice Konwea",
+   "school": "The Ambassadors College, Ota",
+   "medal": "SILVER",
+   "role": null,
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/medals/CYNTHIA-MHSK-KIMANI.pdf",
+   "name": "Cynthia MHSK Kimani",
+   "school": "Moi High School Kabarak",
+   "medal": "BRONZE",
+   "role": null,
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/medals/DAISY-MUKORO-EFETOBORE.pdf",
+   "name": "Daisy Mukoro Efetobore",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": "BRONZE",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/DANIEL-CHIDI-ABARA.pdf",
+   "name": "Daniel Chidi Abara",
+   "school": "The Ambassadors College, Ota",
+   "medal": "GOLD",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/DAVID-ABARA.pdf",
+   "name": "David Abara",
+   "school": "The Ambassadors College, Ota",
+   "medal": "BRONZE",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/DAVID-DOOYUM-UTSAHA.pdf",
+   "name": "David Dooyum Utsaha",
+   "school": "Loyola Jesuit College, Abuja",
+   "medal": "BRONZE",
+   "role": null,
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/medals/DEMILADE-TAIWO.pdf",
+   "name": "Demilade Taiwo",
+   "school": "The Ambassadors College, Ota",
+   "medal": "SILVER",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/ENIIKE-ODEBUNMI.pdf",
+   "name": "Eniike Odebunmi",
+   "school": "The Ambassadors College, Ota",
+   "medal": "BRONZE",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/GOODLUCK-GWOJE-JOBSON-GWATANA.pdf",
+   "name": "Goodluck Gwoje Jobson-Gwatana",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": "BRONZE",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/GRIFFIN-FADHILI-MULANDA.pdf",
+   "name": "Griffin Fadhili Mulanda",
+   "school": "Moi High School Kabarak",
+   "medal": "BRONZE",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/HADRIEL-MUNA.pdf",
+   "name": "Hadriel Muna",
+   "school": "Alliance High School",
+   "medal": "SILVER",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/HALLEL-OKPERE-UDO.pdf",
+   "name": "Hallel Okpere-Udo",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": "SILVER",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/IBUKUNOLUWA-SANYAOLU.pdf",
+   "name": "Ibukunoluwa Sanyaolu",
+   "school": "The Ambassadors College, Ota",
+   "medal": "BRONZE",
+   "role": null,
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/medals/JAMAL-OKUNUBI.pdf",
+   "name": "Jamal Okunubi",
+   "school": "The Ambassadors College, Ota",
+   "medal": "GOLD",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/JERIOLUWA-IREYOMI.pdf",
+   "name": "Jerioluwa Ireyomi",
+   "school": "The Ambassadors College, Ota",
+   "medal": "SILVER",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/KOSISOCHUKWU-OBI.pdf",
+   "name": "Kosisochukwu Obi",
+   "school": "Loyola Jesuit College, Abuja",
+   "medal": "BRONZE",
+   "role": null,
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/medals/MOSES-MAINA.pdf",
+   "name": "Moses Maina",
+   "school": "Alliance High School",
+   "medal": "SILVER",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/OGECHI-AVAJAH.pdf",
+   "name": "Ogechi Avajah",
+   "school": "The Ambassadors College, Ota",
+   "medal": "BRONZE",
+   "role": null,
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/medals/OGHOGHO-MIRIAM-OGBALOR.pdf",
+   "name": "Oghogho Miriam Ogbalor",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": "BRONZE",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/OLOTITOLOLUWA-OGUNLEYE.pdf",
+   "name": "Olotitololuwa Ogunleye",
+   "school": "The Ambassadors College, Ota",
+   "medal": "GOLD",
+   "role": null,
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/medals/OLUWAMUREWA-OGUNLEYE.pdf",
+   "name": "Oluwamurewa Ogunleye",
+   "school": "The Ambassadors College, Ota",
+   "medal": "GOLD",
+   "role": null,
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/medals/TANITOLUWA-AJIBOLA.pdf",
+   "name": "Tanitoluwa Ajibola",
+   "school": "The Ambassadors College, Ota",
+   "medal": "BRONZE",
+   "role": null,
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/medals/UGOCHUKWU-OBI-OKAFOR.pdf",
+   "name": "Ugochukwu Obi-Okafor",
+   "school": "The Ambassadors College, Ota",
+   "medal": "SILVER",
+   "role": null,
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/medals/VICTOR-OSUNWA.pdf",
+   "name": "Victor Osunwa",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": "SILVER",
+   "role": null,
+   "category": "Senior"
+  }
+ ],
+ "participation": [
+  {
+   "file": "certificates/participation/ABDULRAHMAN-SANUSI.pdf",
+   "name": "Abdulrahman Sanusi",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/ABIGAEL-NZIOKI.pdf",
+   "name": "Abigael Nzioki",
+   "school": "Moi High School Kabarak",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/AKAOLISA-UCHEMEFUNA.pdf",
+   "name": "Akaolisa Uchemefuna",
+   "school": "Loyola Jesuit College, Abuja",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/ALLAN-MWENDA.pdf",
+   "name": "Allan Mwenda",
+   "school": "Alliance High School",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": null
+  },
+  {
+   "file": "certificates/participation/ALYSSA-MAINA.pdf",
+   "name": "Alyssa Maina",
+   "school": "Moi High School Kabarak",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": null
+  },
+  {
+   "file": "certificates/participation/AURELIUS-MUREITHI.pdf",
+   "name": "Aurelius Mureithi",
+   "school": "Alliance High School",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/BEATRICE-KONWEA.pdf",
+   "name": "Beatrice Konwea",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/BLESSING-TAIWO.pdf",
+   "name": "Blessing Taiwo",
+   "school": null,
+   "medal": null,
+   "role": "TEAM LEADER",
+   "category": null
+  },
+  {
+   "file": "certificates/participation/CHIMAOBI-IWEGBULAM.pdf",
+   "name": "Chimaobi Iwegbulam",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/CYNTHIA-KIMANI.pdf",
+   "name": "Cynthia Kimani",
+   "school": "Moi High School Kabarak",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/DAMIETE-FRANK-BRIGGS.pdf",
+   "name": "Damiete Frank-Briggs",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/DANIEL-ABARA.pdf",
+   "name": "Daniel Abara",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/DAVID-ABARA.pdf",
+   "name": "David Abara",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/DAVID-DOOYUM-UTSAHA.pdf",
+   "name": "David Dooyum Utsaha",
+   "school": "Loyola Jesuit College, Abuja",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/DEMILADE-TAIWO.pdf",
+   "name": "Demilade Taiwo",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/DOMINION-OKON.pdf",
+   "name": "Dominion Okon",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/EFETOBORE-MUKORO.pdf",
+   "name": "Efetobore Mukoro",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/EILEEN-JUMA.pdf",
+   "name": "Eileen Juma",
+   "school": "Moi High School Kabarak",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/EMMANUEL-MBUGUA.pdf",
+   "name": "Emmanuel Mbugua",
+   "school": "Alliance High School",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": null
+  },
+  {
+   "file": "certificates/participation/ENIIKE-ODEBUNMI.pdf",
+   "name": "Eniike Odebunmi",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/GLORIA-BII.pdf",
+   "name": "Gloria Bii",
+   "school": "Moi High School Kabarak",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/GODWIN-NKEREUWEN.pdf",
+   "name": "Godwin Nkereuwen",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "TEAM LEADER",
+   "category": null
+  },
+  {
+   "file": "certificates/participation/GOODLUCK-JOBSON-GWATANA.pdf",
+   "name": "Goodluck Jobson-Gwatana",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/GRIFFIN-MULANDA.pdf",
+   "name": "Griffin Mulanda",
+   "school": "Moi High School Kabarak",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/HADRIEL-MUNA.pdf",
+   "name": "Hadriel Muna",
+   "school": "Alliance High School",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/HALLEL-OKPERE-UDO.pdf",
+   "name": "Hallel Okpere-Udo",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/HERINE-OTIENO.pdf",
+   "name": "Herine Otieno",
+   "school": null,
+   "medal": null,
+   "role": "DELEGATE",
+   "category": null
+  },
+  {
+   "file": "certificates/participation/IBUKUNOLUWA-SANYAOLU.pdf",
+   "name": "Ibukunoluwa Sanyaolu",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/JAMAL-OKUNUBI.pdf",
+   "name": "Jamal Okunubi",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/JEPKORIR-CHEPSOM.pdf",
+   "name": "Jepkorir Chepsom",
+   "school": "Moi High School Kabarak",
+   "medal": null,
+   "role": "TEAM LEADER",
+   "category": null
+  },
+  {
+   "file": "certificates/participation/JERIOLA-IREYOMI.pdf",
+   "name": "Jeriola Ireyomi",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/JOHANNA-DANIEL.pdf",
+   "name": "Johanna Daniel",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/KAYLA-OKOYE.pdf",
+   "name": "Kayla Okoye",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/KOLAWOLE-ORIOWO.pdf",
+   "name": "Kolawole Oriowo",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "DELEGATE",
+   "category": null
+  },
+  {
+   "file": "certificates/participation/KOSISOCHUKWU-OBI.pdf",
+   "name": "Kosisochukwu Obi",
+   "school": "Loyola Jesuit College, Abuja",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/MAYA-OKWU.pdf",
+   "name": "Maya Okwu",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/MICHAEL-ABAH.pdf",
+   "name": "Michael Abah",
+   "school": "Loyola Jesuit College, Abuja",
+   "medal": null,
+   "role": "TEAM LEADER",
+   "category": null
+  },
+  {
+   "file": "certificates/participation/MOJETOLUWA-MAJEKODUNMI.pdf",
+   "name": "Mojetoluwa Majekodunmi",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/MORAYO-ODEYEMI.pdf",
+   "name": "Morayo Odeyemi",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": null,
+   "role": "DELEGATE",
+   "category": null
+  },
+  {
+   "file": "certificates/participation/MOSES-KANYOTU.pdf",
+   "name": "Moses Kanyotu",
+   "school": "Alliance High School",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": null
+  },
+  {
+   "file": "certificates/participation/OBOSI-IYOR-ININO.pdf",
+   "name": "Obosi-Iyor Inino",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/OGECHI-AVAJAH.pdf",
+   "name": "Ogechi Avajah",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/OGECHI-IBEH.pdf",
+   "name": "Ogechi Ibeh",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": null,
+   "role": "TEAM LEADER",
+   "category": null
+  },
+  {
+   "file": "certificates/participation/OGHOGHO-OGBALOR.pdf",
+   "name": "Oghogho Ogbalor",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/OLOTITOLOLUWA-OGUNLEYE.pdf",
+   "name": "Olotitololuwa Ogunleye",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/OLUWAMUREWA-OGUNLEYE.pdf",
+   "name": "Oluwamurewa Ogunleye",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/OMESHAM-OPUTE.pdf",
+   "name": "Omesham Opute",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/RABYJOS-OBWANGI.pdf",
+   "name": "Rabyjos Obwangi",
+   "school": "Moi High School Kabarak",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/RICHARD-ADEGBOYE.pdf",
+   "name": "Richard Adegboye",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/RICHARD-KINIIYA.pdf",
+   "name": "Richard Kiniiya",
+   "school": "Alliance High School",
+   "medal": null,
+   "role": "TEAM LEADER",
+   "category": null
+  },
+  {
+   "file": "certificates/participation/SHAWN-KITHINJI.pdf",
+   "name": "Shawn Kithinji",
+   "school": "Moi High School Kabarak",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/TANITOLUWA-AJIBOLA.pdf",
+   "name": "Tanitoluwa Ajibola",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/TEMIDIRE-JINADU.pdf",
+   "name": "Temidire Jinadu",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/TENIOLUWA-FILANI.pdf",
+   "name": "Tenioluwa Filani",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/TESTIMONY-OLULADE.pdf",
+   "name": "Testimony Olulade",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/TIM-ONYANGO.pdf",
+   "name": "Tim Onyango",
+   "school": "Alliance High School",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": null
+  },
+  {
+   "file": "certificates/participation/UGOCHUKWU-OBI-OKAFOR.pdf",
+   "name": "Ugochukwu Obi-Okafor",
+   "school": "The Ambassadors College, Ota",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/VICTOR-OSUNWA.pdf",
+   "name": "Victor Osunwa",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  },
+  {
+   "file": "certificates/participation/WORTHY-AGHA-DAVID.pdf",
+   "name": "Worthy Agha-David",
+   "school": "Graceland International School, Port Harcourt",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Junior"
+  },
+  {
+   "file": "certificates/participation/XAVIER-ANEKEYA.pdf",
+   "name": "Xavier Anekeya",
+   "school": "Moi High School Kabarak",
+   "medal": null,
+   "role": "CONTESTANT",
+   "category": "Senior"
+  }
+ ]
+}
