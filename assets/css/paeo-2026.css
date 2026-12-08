@@ -440,7 +440,7 @@
 
 /* Medal chips */
 
-.paeo-medal {
+.paeo-medalchip {
 	display: inline-block;
 	border-radius: 999px;
 	padding: 5px 12px;
@@ -452,25 +452,25 @@
 	white-space: nowrap;
 }
 
-.paeo-medal--gold {
+.paeo-medalchip--gold {
 	background: var(--paeo-gold-bg);
 	color: #8a6d0b;
 	border-color: #ecd58a;
 }
 
-.paeo-medal--silver {
+.paeo-medalchip--silver {
 	background: var(--paeo-silver-bg);
 	color: #5c6670;
 	border-color: #d3d9df;
 }
 
-.paeo-medal--bronze {
+.paeo-medalchip--bronze {
 	background: var(--paeo-bronze-bg);
 	color: #8b4f24;
 	border-color: #e9cdb9;
 }
 
-.paeo-medal--none {
+.paeo-medalchip--none {
 	color: #9aa5b1;
 }
 

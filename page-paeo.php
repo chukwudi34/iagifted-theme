@@ -44,9 +44,9 @@ $paeo_fmt = function ( $value ) {
 
 $paeo_chip = function ( $medal ) {
 	if ( empty( $medal ) ) {
-		return '<span class="paeo-medal paeo-medal--none">&ndash;</span>';
+		return '<span class="paeo-medalchip paeo-medalchip--none">&ndash;</span>';
 	}
-	$class = 'paeo-medal paeo-medal--' . strtolower( $medal );
+	$class = 'paeo-medalchip paeo-medalchip--' . strtolower( $medal );
 	return '<span class="' . esc_attr( $class ) . '">' . esc_html( $medal ) . '</span>';
 };
 
@@ -149,7 +149,7 @@ $paeo_cert_group = function ( $title, $subtitle, $certs, $type ) use ( $paeo_bas
 							<td>
 								<?php
 								if ( 'excellence' === $type ) {
-									echo $medal ? '<span class="paeo-medal paeo-medal--' . esc_attr( strtolower( $medal ) ) . '">' . esc_html( $medal ) . '</span>' : '<span class="muted">&ndash;</span>';
+									echo $medal ? '<span class="paeo-medalchip paeo-medalchip--' . esc_attr( strtolower( $medal ) ) . '">' . esc_html( $medal ) . '</span>' : '<span class="muted">&ndash;</span>';
 								} else {
 									echo esc_html( $role );
 								}
