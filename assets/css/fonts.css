@@ -1,0 +1,102 @@
+@charset "utf-8";
+/* CSS Document */
+
+@font-face {
+	font-family: 'RobotoThin';
+	src: url(../fonts/Roboto-Thin.ttf);
+	font-weight: normal;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'RobotoLight';
+	src: url(../fonts/Roboto-Light.ttf);
+	font-weight: normal;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'RobotoReg';
+	src: url(../fonts/Roboto-Regular.ttf);
+	font-weight: normal;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'RobotoMedium';
+	src: url(../fonts/Roboto-Medium.ttf);
+	font-weight: normal;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'RobotoBold';
+	src: url(../fonts/Roboto-Bold.ttf);
+	font-weight: normal;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'RobotoBlack';
+	src: url(../fonts/Roboto-Black.ttf);
+	font-weight: normal;
+	font-style: normal;
+}
+
+
+@font-face {
+	font-family: 'HeeboThin';
+	src: url(../fonts/Heebo-Thin.ttf);
+	font-weight: normal;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'HeeboLight';
+	src: url(../fonts/Heebo-Light.ttf);
+	font-weight: normal;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'HeeboReg';
+	src: url(../fonts/Heebo-Regular.ttf);
+	font-weight: normal;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'HeeboMedium';
+	src: url(../fonts/Heebo-Medium.ttf);
+	font-weight: normal;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'HeeboBold';
+	src: url(../fonts/Heebo-Bold.ttf);
+	font-weight: normal;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'HeeboBlack';
+	src: url(../fonts/Heebo-Black.ttf);
+	font-weight: normal;
+	font-style: normal;
+}
+
+
+
+
+@font-face {
+	font-family: 'NotoSansReg';
+	src: url(../fonts/NotoSans-Regular.ttf);
+	font-weight: normal;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'NotoSansBold';
+	src: url(../fonts/NotoSans-Bold.ttf);
+	font-weight: normal;
+	font-style: normal;
+}
+
+
+@font-face {
+	font-family: 'PavanamReg';
+	src: url(../fonts/Pavanam-Regular.ttf);
+	font-weight: normal;
+	font-style: normal;
+}
+
