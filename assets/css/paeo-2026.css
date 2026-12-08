@@ -1,0 +1,717 @@
+/* ==========================================================================
+   2026 PAEO Results & Certificates
+   Matches the iagifted design system (brand blue #167fc3, Roboto family).
+   ========================================================================== */
+
+.paeo-page {
+	--paeo-brand: #167fc3;
+	--paeo-brand-dark: #0e5f93;
+	--paeo-brand-soft: #eaf4fb;
+	--paeo-ink: #12293f;
+	--paeo-ink-soft: #16283a;
+	--paeo-body: #5a5b5c;
+	--paeo-line: #e2e8ee;
+	--paeo-bg: #f6f4f2;
+	--paeo-gold: #c9a227;
+	--paeo-gold-bg: #fdf6e0;
+	--paeo-silver: #7c8794;
+	--paeo-silver-bg: #f1f3f5;
+	--paeo-bronze: #a96a3c;
+	--paeo-bronze-bg: #fbefe7;
+	color: var(--paeo-body);
+	font-family: 'RobotoReg', Arial, sans-serif;
+}
+
+/* ---------- HERO ---------- */
+
+.paeo-hero {
+	position: relative;
+	background: linear-gradient(135deg, #0b2233 0%, #123c5a 55%, #16527a 100%);
+	color: #fff;
+	padding: 72px 0 64px;
+	overflow: hidden;
+}
+
+.paeo-hero::after {
+	content: "";
+	position: absolute;
+	right: -120px;
+	top: -120px;
+	width: 420px;
+	height: 420px;
+	border-radius: 50%;
+	background: rgba(22, 127, 195, 0.28);
+	filter: blur(10px);
+	pointer-events: none;
+}
+
+.paeo-wrap {
+	width: 100%;
+	max-width: 1220px;
+	margin: 0 auto;
+	padding: 0 24px;
+	position: relative;
+	z-index: 2;
+}
+
+.paeo-crumbs {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 11px;
+	letter-spacing: .12em;
+	text-transform: uppercase;
+	color: rgba(255, 255, 255, .72);
+	margin-bottom: 26px;
+}
+
+.paeo-crumbs a {
+	color: rgba(255, 255, 255, .82);
+}
+
+.paeo-crumbs a:hover {
+	color: #fff;
+}
+
+.paeo-crumbs .sep {
+	color: rgba(255, 255, 255, .4);
+}
+
+.paeo-crumbs .current {
+	color: #fff;
+}
+
+.paeo-hero-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 260px;
+	gap: 40px;
+	align-items: center;
+}
+
+.paeo-eyebrow {
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 12px;
+	letter-spacing: .18em;
+	text-transform: uppercase;
+	color: #9fd0ee;
+	margin-bottom: 12px;
+}
+
+.paeo-hero h1 {
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 46px;
+	line-height: 1.12;
+	color: #fff;
+	margin: 0 0 18px;
+}
+
+.paeo-hero-meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px 26px;
+	font-size: 14px;
+	color: rgba(255, 255, 255, .82);
+	margin-bottom: 22px;
+}
+
+.paeo-hero-meta span {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.paeo-hero-meta i {
+	color: #9fd0ee;
+}
+
+.paeo-status {
+	display: inline-flex;
+	align-items: center;
+	gap: 9px;
+	background: #e9f7ef;
+	color: #157347;
+	border: 1px solid #b8e3c9;
+	border-radius: 999px;
+	padding: 9px 18px;
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 12px;
+	letter-spacing: .1em;
+	text-transform: uppercase;
+}
+
+.paeo-status i {
+	font-size: 13px;
+}
+
+.paeo-logo-panel {
+	background: #fff;
+	border-radius: 16px;
+	padding: 16px;
+	box-shadow: 0 22px 40px -22px rgba(0, 0, 0, .55);
+}
+
+.paeo-logo-panel img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+/* ---------- ALERT ---------- */
+
+.paeo-alert-outer {
+	background: #fff;
+}
+
+.paeo-alert {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 22px;
+	background: var(--paeo-brand-soft);
+	border: 1px solid #cfe6f6;
+	border-left: 6px solid var(--paeo-brand);
+	border-radius: 12px;
+	padding: 24px 28px;
+	margin: 40px 0 0;
+}
+
+.paeo-alert h2 {
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 21px;
+	color: var(--paeo-ink);
+	margin: 0 0 6px;
+}
+
+.paeo-alert p {
+	margin: 0;
+	font-size: 15px;
+	line-height: 1.55;
+	max-width: 720px;
+}
+
+.paeo-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	background: var(--paeo-brand);
+	color: #fff !important;
+	border: 1px solid var(--paeo-brand);
+	border-radius: 999px;
+	padding: 13px 26px;
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 14px;
+	letter-spacing: .02em;
+	transition: background .2s ease, border-color .2s ease, transform .2s ease;
+	white-space: nowrap;
+}
+
+.paeo-btn:hover {
+	background: var(--paeo-brand-dark);
+	border-color: var(--paeo-brand-dark);
+	transform: translateY(-1px);
+}
+
+/* ---------- INTRO ---------- */
+
+.paeo-intro {
+	padding: 52px 0 8px;
+}
+
+.paeo-intro h2 {
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 30px;
+	color: var(--paeo-ink);
+	margin: 0 0 14px;
+}
+
+.paeo-intro p {
+	font-size: 16px;
+	line-height: 1.65;
+	max-width: 880px;
+	margin: 0 0 26px;
+}
+
+.paeo-facts {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 18px;
+}
+
+.paeo-fact {
+	background: var(--paeo-bg);
+	border-radius: 12px;
+	padding: 20px 22px;
+}
+
+.paeo-fact .lbl {
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 11px;
+	letter-spacing: .14em;
+	text-transform: uppercase;
+	color: var(--paeo-brand-dark);
+	margin-bottom: 7px;
+}
+
+.paeo-fact .val {
+	font-size: 15px;
+	line-height: 1.5;
+	color: var(--paeo-ink);
+}
+
+/* ---------- RESULTS SECTION ---------- */
+
+.paeo-results {
+	padding: 56px 0 70px;
+	scroll-margin-top: 90px;
+}
+
+.paeo-results-head {
+	max-width: 900px;
+	margin-bottom: 34px;
+}
+
+.paeo-results-head h2 {
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 34px;
+	line-height: 1.2;
+	color: var(--paeo-ink);
+	margin: 0 0 14px;
+}
+
+.paeo-results-head p {
+	font-size: 16px;
+	line-height: 1.65;
+	margin: 0;
+}
+
+.paeo-stats {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 18px;
+	margin-bottom: 40px;
+}
+
+.paeo-stat {
+	background: #fff;
+	border: 1px solid var(--paeo-line);
+	border-radius: 14px;
+	padding: 24px 22px;
+	box-shadow: 0 14px 26px -22px rgba(18, 41, 63, .45);
+}
+
+.paeo-stat .num {
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 40px;
+	line-height: 1;
+	color: var(--paeo-brand);
+	margin-bottom: 8px;
+}
+
+.paeo-stat .lbl {
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 15px;
+	color: var(--paeo-ink);
+	margin-bottom: 4px;
+}
+
+.paeo-stat .sub {
+	font-size: 13px;
+	color: #7b8794;
+}
+
+/* ---------- TABS ---------- */
+
+.paeo-tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-bottom: 26px;
+}
+
+.paeo-tab {
+	appearance: none;
+	cursor: pointer;
+	background: #fff;
+	border: 1px solid var(--paeo-line);
+	border-radius: 999px;
+	padding: 11px 20px;
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 14px;
+	color: var(--paeo-ink);
+	transition: background .18s ease, border-color .18s ease, color .18s ease;
+}
+
+.paeo-tab:hover {
+	border-color: var(--paeo-brand);
+	color: var(--paeo-brand);
+}
+
+.paeo-tab .count {
+	font-size: 12px;
+	opacity: .7;
+	margin-left: 4px;
+}
+
+.paeo-tab[aria-selected="true"] {
+	background: var(--paeo-brand);
+	border-color: var(--paeo-brand);
+	color: #fff;
+}
+
+.paeo-pane[hidden] {
+	display: none;
+}
+
+/* ---------- TABLES ---------- */
+
+.paeo-table-wrap {
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+	border: 1px solid var(--paeo-line);
+	border-radius: 12px;
+	background: #fff;
+}
+
+.paeo-table {
+	width: 100%;
+	min-width: 940px;
+	border-collapse: collapse;
+	font-size: 14px;
+}
+
+.paeo-table caption {
+	text-align: left;
+	padding: 16px 18px 4px;
+	font-size: 13px;
+	color: #7b8794;
+}
+
+.paeo-table thead th {
+	background: var(--paeo-ink-soft);
+	color: #fff;
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 11px;
+	letter-spacing: .09em;
+	text-transform: uppercase;
+	padding: 13px 14px;
+	text-align: left;
+	white-space: nowrap;
+}
+
+.paeo-table thead th.num,
+.paeo-table td.num {
+	text-align: right;
+}
+
+.paeo-table tbody td {
+	padding: 13px 14px;
+	border-top: 1px solid var(--paeo-line);
+	vertical-align: middle;
+}
+
+.paeo-table tbody tr:nth-child(even) td {
+	background: #fbfcfd;
+}
+
+.paeo-table tbody tr:hover td {
+	background: #f2f8fd;
+}
+
+.paeo-table .name {
+	font-family: 'RobotoBold', Arial, sans-serif;
+	color: var(--paeo-ink);
+}
+
+.paeo-table .total {
+	font-family: 'RobotoBold', Arial, sans-serif;
+	color: var(--paeo-ink);
+}
+
+.paeo-table .muted {
+	color: #9aa5b1;
+}
+
+.paeo-table .school {
+	min-width: 210px;
+}
+
+/* Medal chips */
+
+.paeo-medal {
+	display: inline-block;
+	border-radius: 999px;
+	padding: 5px 12px;
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 10px;
+	letter-spacing: .11em;
+	text-transform: uppercase;
+	border: 1px solid transparent;
+	white-space: nowrap;
+}
+
+.paeo-medal--gold {
+	background: var(--paeo-gold-bg);
+	color: #8a6d0b;
+	border-color: #ecd58a;
+}
+
+.paeo-medal--silver {
+	background: var(--paeo-silver-bg);
+	color: #5c6670;
+	border-color: #d3d9df;
+}
+
+.paeo-medal--bronze {
+	background: var(--paeo-bronze-bg);
+	color: #8b4f24;
+	border-color: #e9cdb9;
+}
+
+.paeo-medal--none {
+	color: #9aa5b1;
+}
+
+/* Download buttons */
+
+.paeo-dl {
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+	border: 1px solid var(--paeo-brand);
+	color: var(--paeo-brand) !important;
+	background: #fff;
+	border-radius: 999px;
+	padding: 7px 14px;
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 12px;
+	white-space: nowrap;
+	transition: background .18s ease, color .18s ease;
+}
+
+.paeo-dl:hover {
+	background: var(--paeo-brand);
+	color: #fff !important;
+}
+
+/* ---------- CERTIFICATES TAB ---------- */
+
+.paeo-search-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 14px;
+	margin-bottom: 24px;
+}
+
+.paeo-search {
+	position: relative;
+	flex: 1 1 320px;
+	max-width: 460px;
+}
+
+.paeo-search i {
+	position: absolute;
+	left: 18px;
+	top: 50%;
+	transform: translateY(-50%);
+	color: #9aa5b1;
+	font-size: 14px;
+}
+
+.paeo-search input {
+	width: 100%;
+	border: 1px solid var(--paeo-line);
+	border-radius: 999px;
+	padding: 13px 20px 13px 44px;
+	font-family: 'RobotoReg', Arial, sans-serif;
+	font-size: 14px;
+	color: var(--paeo-ink);
+	background: #fff;
+	outline: none;
+	transition: border-color .18s ease, box-shadow .18s ease;
+}
+
+.paeo-search input:focus {
+	border-color: var(--paeo-brand);
+	box-shadow: 0 0 0 3px rgba(22, 127, 195, .14);
+}
+
+.paeo-counter {
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 13px;
+	color: #7b8794;
+}
+
+.paeo-cert-group + .paeo-cert-group {
+	margin-top: 34px;
+}
+
+.paeo-group-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 8px;
+	margin-bottom: 12px;
+}
+
+.paeo-group-head h3 {
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 19px;
+	color: var(--paeo-ink);
+	margin: 0;
+}
+
+.paeo-group-head .paeo-group-count {
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 13px;
+	color: var(--paeo-brand);
+	background: var(--paeo-brand-soft);
+	border-radius: 999px;
+	padding: 4px 12px;
+}
+
+.paeo-cert-empty {
+	display: none;
+	background: #fff;
+	border: 1px dashed #ccd6df;
+	border-radius: 12px;
+	padding: 34px 22px;
+	text-align: center;
+	color: #7b8794;
+	font-size: 15px;
+	margin-top: 20px;
+}
+
+.paeo-cert-empty.is-visible {
+	display: block;
+}
+
+/* ---------- DOWNLOADS TAB ---------- */
+
+.paeo-downloads {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 18px;
+}
+
+.paeo-card {
+	display: flex;
+	gap: 18px;
+	align-items: flex-start;
+	background: #fff;
+	border: 1px solid var(--paeo-line);
+	border-radius: 14px;
+	padding: 24px;
+	box-shadow: 0 14px 26px -22px rgba(18, 41, 63, .4);
+}
+
+.paeo-card .ico {
+	flex: 0 0 46px;
+	width: 46px;
+	height: 46px;
+	border-radius: 12px;
+	background: var(--paeo-brand-soft);
+	color: var(--paeo-brand);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 18px;
+}
+
+.paeo-card h4 {
+	font-family: 'RobotoBold', Arial, sans-serif;
+	font-size: 16px;
+	color: var(--paeo-ink);
+	margin: 0 0 6px;
+}
+
+.paeo-card p {
+	font-size: 13.5px;
+	line-height: 1.55;
+	margin: 0 0 14px;
+	color: var(--paeo-body);
+}
+
+.paeo-card .meta {
+	font-size: 12px;
+	color: #9aa5b1;
+	text-transform: uppercase;
+	letter-spacing: .08em;
+	margin-bottom: 12px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 1024px) {
+	.paeo-hero-grid {
+		grid-template-columns: minmax(0, 1fr) 190px;
+		gap: 28px;
+	}
+	.paeo-hero h1 {
+		font-size: 38px;
+	}
+	.paeo-facts {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 820px) {
+	.paeo-hero {
+		padding: 56px 0 48px;
+	}
+	.paeo-hero-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+	.paeo-logo-panel {
+		max-width: 230px;
+		order: -1;
+	}
+	.paeo-hero h1 {
+		font-size: 32px;
+	}
+	.paeo-stats {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+	.paeo-alert {
+		padding: 20px;
+	}
+	.paeo-alert .paeo-btn {
+		width: 100%;
+		justify-content: center;
+	}
+	.paeo-results-head h2 {
+		font-size: 27px;
+	}
+	.paeo-downloads {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+@media (max-width: 600px) {
+	.paeo-wrap {
+		padding: 0 18px;
+	}
+	.paeo-intro h2 {
+		font-size: 24px;
+	}
+	.paeo-facts {
+		grid-template-columns: minmax(0, 1fr);
+	}
+	.paeo-stat .num {
+		font-size: 32px;
+	}
+	.paeo-tabs {
+		gap: 8px;
+	}
+	.paeo-tab {
+		padding: 9px 15px;
+		font-size: 13px;
+	}
+	.paeo-card {
+		padding: 20px;
+	}
+}
