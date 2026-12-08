@@ -12,6 +12,10 @@ $paeo_upload = wp_upload_dir();
 $paeo_base   = trailingslashit( $paeo_upload['baseurl'] ) . 'paeo-2026';
 $paeo_path   = trailingslashit( $paeo_upload['basedir'] ) . 'paeo-2026';
 
+$paeo_logo = is_readable( $paeo_path . '/logo.png' )
+	? $paeo_base . '/logo.png'
+	: get_template_directory_uri() . '/assets/img/partners/paeo.png';
+
 $paeo_data_file = get_template_directory() . '/assets/data/paeo-2026.json';
 $paeo_data      = is_readable( $paeo_data_file )
 	? json_decode( file_get_contents( $paeo_data_file ), true )
@@ -284,7 +288,7 @@ $paeo_card = function ( $download ) use ( $paeo_base, $paeo_size ) {
 				</div>
 
 				<div class="paeo-logo-panel">
-					<img src="<?php echo esc_url( $paeo_base . '/logo.png' ); ?>" alt="Pan African Economics Olympiad" />
+					<img src="<?php echo esc_url( $paeo_logo ); ?>" alt="Pan African Economics Olympiad" />
 				</div>
 			</div>
 		</div>
